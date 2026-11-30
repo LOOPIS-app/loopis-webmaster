@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LOOPIS Webmaster
  * Description: Plugin providing tools for webmasters of LOOPIS.app
- * Version:     0.01
+ * Version:     0.03
  * Author:      The Develoopers
  * Author URI:  https://loopis.org
  * License:     GPL-3.0-or-later
@@ -51,11 +51,19 @@ function loopis_webmaster_menu() {
     );
     add_submenu_page(
         'loopis-webmaster',
-        'LOOPIS Image Conversion',
-        'Image Conversion',
+        'Move User',
+        'Move User',
         'manage_options',
-        'loopis-image-conversion',
-        'loopis_image_conversion_render_page'
+        'move-user',
+        'loopis_move_user_page'
+    );
+    add_submenu_page(
+        'loopis-webmaster',
+        'QR Codes',
+        'QR Codes',
+        'manage_options',
+        'loopis-qrs',
+        'loopis_qr_codes_render_page'
     );
     add_submenu_page(
         'loopis-webmaster',
@@ -67,11 +75,11 @@ function loopis_webmaster_menu() {
     );
     add_submenu_page(
         'loopis-webmaster',
-        'Move User',
-        'Move User',
+        'LOOPIS Image Conversion',
+        'Image Conversion',
         'manage_options',
-        'move-user',
-        'loopis_move_user_page'
+        'loopis-image-conversion',
+        'loopis_image_conversion_render_page'
     );
     remove_submenu_page('loopis-webmaster', 'loopis-webmaster');
 }
